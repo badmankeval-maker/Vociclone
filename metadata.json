@@ -1,0 +1,6 @@
+{
+  "name": "VociClone",
+  "description": "A high-fidelity immersive voice cloning and audio revoicing suite, featuring real-time local DSP voice-morphing, neural ElevenLabs speech-to-speech conversion, and Gemini-powered script synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
